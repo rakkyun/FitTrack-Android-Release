@@ -1,0 +1,13 @@
+# Keep private configuration and release binaries out of the Git tree
+.env
+.env.*
+!.env.example
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pem
+*.key
+*.mp4
+*.mov
+node_modules/

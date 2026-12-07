@@ -1,6 +1,6 @@
 # FitTrack for Android
 
-FitTrack is a personal fitness-tracking app built individually over approximately six to seven months with AI-assisted development tools. AI assisted the development process; the app itself does not use an AI model for coaching or nutrition estimates.
+FitTrack is a personal fitness-tracking app built individually over approximately six to seven weeks with AI-assisted development tools. AI assisted the development process; the app itself does not use an AI model for coaching or nutrition estimates.
 
 ## Download the Android preview
 
